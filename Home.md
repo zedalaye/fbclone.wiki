@@ -1,3 +1,3 @@
-Howtos:
+#Howtos
 
-HowToConvertBadlyEncodedFirebirdDatabases
+* [[Howto convert badly encoded Firebird databases]]
